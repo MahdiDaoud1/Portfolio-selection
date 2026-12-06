@@ -1,0 +1,6 @@
+numpy
+cvxpy
+scipy
+yfinance
+matplotlib
+riskfolio-lib

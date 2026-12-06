@@ -18,9 +18,9 @@ def download_finance_data(n_assets=10):
     assets.sort()
 
     # Downloading data
-    if n_assets>23:
-        print('Warning: max number of assets is limited to 23')
-        n_assets = 23
+    if n_assets>21:
+        print('Warning: max number of assets is limited to 21')
+        n_assets = 21
 
     # Training
     training_data = yf.download(assets[:n_assets], start=start, end=end, group_by="ticker")

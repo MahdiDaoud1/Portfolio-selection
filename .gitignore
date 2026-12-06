@@ -2,3 +2,5 @@
 __pychache__
 *.pdf
 plot.py
+notes.txt
+.gitignore
